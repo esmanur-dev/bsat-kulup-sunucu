@@ -1,0 +1,2 @@
+drwxrwxr-x 2 esmanur kulup 4096 Dec  2 15:43 /srv/kulup
+kulup:x:1001:esmanur
